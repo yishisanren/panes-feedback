@@ -1,0 +1,22 @@
+name: Panes Lite feature request (no root)
+description: Something you would like Panes Lite to add or improve
+labels: ["enhancement", "lite"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe what you want to do and what gets in the way. Do not include private information.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Panes Lite to do?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model and ROM
+      placeholder: "Galaxy Z Fold6, One UI 8"

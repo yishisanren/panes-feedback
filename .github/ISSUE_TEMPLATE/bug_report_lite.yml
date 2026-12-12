@@ -1,0 +1,64 @@
+name: Panes Lite bug report (no root)
+description: Something in Panes Lite does not work as it should
+labels: ["bug", "lite"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us what happened and include a screen recording or diagnostic log if you can.
+        This report will be public. Remove personal information, pairing codes and unlock codes from all attachments.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what Panes Lite did instead.
+      placeholder: "1. Open the workbench\n2. Tap a side pane\n3. The main pane goes black"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Panes Lite version
+      description: Shown on the Panes Lite settings home page.
+      placeholder: "1.0.2 (341)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone model
+      placeholder: "Xiaomi 15, Galaxy Z Fold6, OnePlus 13 …"
+    validations:
+      required: true
+  - type: input
+    id: rom
+    attributes:
+      label: ROM and Android version
+      placeholder: "HyperOS 3.0.2 (Android 16), One UI 8, OxygenOS 16 …"
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Often
+        - Sometimes
+        - Happened once
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Screen recording and diagnostics
+      description: "Drag files here. If you started this report in Panes Lite, look for Panes_report_….txt in Downloads."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checked first
+      options:
+        - label: I am on the latest version
+          required: true
+        - label: Panes Lite shows that the service is ready
+          required: false
