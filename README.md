@@ -25,7 +25,7 @@ The zip holds Panes's own log (which windows it moved and when) and the make-up 
 
 ## Unlock and payment questions
 
-Problems with an unlock code or a payment include your machine code and order details. Open an issue with the **Unlock or payment** template and leave out anything you do not want public; the developer will follow up there.
+Send problems with an unlock code, a payment or a refund through the [private support form](https://my.feishu.cn/share/base/shrcn7gYOpCevm4vjtweE4Vyywh): choose “建议” (Suggestion) and leave a way to reply to you. Issues here are public, so never post your machine code, order number, receipt, unlock code or email address.
 
 ## Languages
 
